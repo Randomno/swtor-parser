@@ -1,0 +1,9 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/swtor-parser/bin
+/swtor-parser/obj
+/swtor-parser/Properties
+/swtor-parser/test.cs
